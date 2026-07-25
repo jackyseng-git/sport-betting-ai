@@ -1,45 +1,38 @@
-# Project Overview
+# Sport Betting Decision AI
 
+## Project Vision
 
-## Project Name
+Sport Betting Decision AI is an analytical decision-support platform designed to help users analyze sports events using historical data, live information, statistical models and machine learning.
 
-Sport Betting Decision AI
-
-
----
-
-## Vision
-
-Build an AI-assisted decision support platform for sports betting analysis.
-
-The objective is not to predict guaranteed winners.
-
-The objective is to provide:
-
-- statistical analysis
-- probability estimation
-- risk evaluation
-- explainable recommendations
+The objective is not to predict guaranteed outcomes but to provide probability-based analysis and risk evaluation.
 
 
 ---
 
-## Target Users
+# Main Objectives
 
-Users who want analytical support before making sports betting decisions.
+The platform should provide:
+
+- Match analysis
+- Player performance analysis
+- Historical statistics
+- Live data integration
+- Probability estimation
+- Risk indicators
+- Explainable predictions
+- Dashboard visualization
 
 
 ---
 
-## Supported Sports
+# Sports Scope
 
-Initial target:
+Initial target sports:
 
 - Tennis ATP
 - Tennis WTA
 
-
-Future extensions:
+Future possible extensions:
 
 - Football
 - Basketball
@@ -48,65 +41,84 @@ Future extensions:
 
 ---
 
-## Main Features
+# MVP Goal
 
+The first version should allow users to:
 
-### Match Analysis
-
-Analyze upcoming matches using:
-
-- historical performance
-- player statistics
-- rankings
-- recent form
-- surface performance
-- head-to-head
+- View upcoming matches
+- Analyze player statistics
+- Compare opponents
+- Calculate winning probabilities
+- Display prediction explanations
+- Track prediction accuracy over time
 
 
 ---
 
-### Prediction Engine
+# Functional Areas
 
-Generate:
+## Data Collection
 
-- winning probability
-- confidence score
-- risk indicators
-- explanation
+Responsibilities:
+
+- Collect historical matches
+- Collect player rankings
+- Collect statistics
+- Collect live match information
+
+
+## Analysis Engine
+
+Responsibilities:
+
+- Calculate performance indicators
+- Compare players
+- Generate features
+
+
+## Prediction Engine
+
+Responsibilities:
+
+- Generate probabilities
+- Evaluate confidence
+- Explain prediction factors
+
+
+## Backend API
+
+Responsibilities:
+
+- Provide business logic
+- Expose REST APIs
+- Manage application data
+
+
+## Frontend
+
+Responsibilities:
+
+- Display dashboards
+- Show predictions
+- Visualize statistics
+
 
 
 ---
 
-### Live Data
-
-The system may consume:
-
-- live matches
-- live statistics
-- odds evolution
-
-
----
-
-### Historical Analysis
-
-The system stores:
-
-- previous matches
-- player history
-- ranking evolution
-- betting market history
-
-
----
-
-## Technical Vision
-
+# Technology Direction
 
 Backend:
 
-- Java 21
+- Java
 - Spring Boot 4.1.0
+- Maven
+
+
+Database:
+
+- PostgreSQL
+- Flyway migrations
 
 
 Frontend:
@@ -115,28 +127,62 @@ Frontend:
 - TypeScript
 
 
-Database:
-
-- PostgreSQL
-
-
-AI:
-
-- Machine Learning models
-- Statistical models
-- LLM assistance
-
-
 Infrastructure:
 
 - Docker
-- CI/CD
+
+
+AI / ML:
+
+- Python ecosystem
+- Statistical models
+- Machine learning models
+
 
 
 ---
 
-## Important Principle
+# Development Principles
 
-The system assists decision making.
+The project follows:
 
-It does not guarantee betting success.
+- Clean architecture
+- Security by design
+- Automated testing
+- Documentation first
+- Incremental development
+
+
+---
+
+# Current Status
+
+Phase:
+
+Project initialization
+
+
+Completed:
+
+- AI development framework created
+- Repository initialized
+
+
+Next steps:
+
+- Define architecture
+- Define database model
+- Create backend foundation
+
+
+
+---
+
+# Important Constraints
+
+The system:
+
+- Provides decision support only
+- Does not guarantee betting outcomes
+- Must communicate uncertainty
+- Must keep predictions explainable
